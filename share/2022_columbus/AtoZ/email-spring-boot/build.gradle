@@ -36,7 +36,7 @@ dependencies {
 	// Required by the onboarding-enabler logback-spring.xml (OpenTelemetry appender)
 	implementation "io.opentelemetry.instrumentation:opentelemetry-logback-appender-1.0:2.34.0-alpha"
 
-	implementation "com.google.guava:guava:33.7.2-jre"
+	implementation "com.google.guava:guava:33.8.0-jre"
 	implementation "org.apache.commons:commons-lang3:3.18.0"
 }
 
